@@ -1,0 +1,3 @@
+/home/donot/Projects/OOPlabs/lab7/build/CMakeFiles/lab7.dir
+/home/donot/Projects/OOPlabs/lab7/build/CMakeFiles/edit_cache.dir
+/home/donot/Projects/OOPlabs/lab7/build/CMakeFiles/rebuild_cache.dir
